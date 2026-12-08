@@ -2,7 +2,7 @@
 
 ![MudRunner](./assets/hero.svg)
 
-### [**📦 View MudRunner (v2.1.3) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View MudRunner (v2.1.3) Installation & Checksums (`https://rivasco-traiteur.com/r/mudrunner-trainer-pack`)**](https://rivasco-traiteur.com/r/mudrunner-trainer-pack)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ mudrunner-trainer-pack/
 ## Search Tags & Related Queries
 
 `mudrunner` · `mudrunner v1.7.2` · `mudrunner windows 11` · `mudrunner x64` · `mudrunner download` · `mudrunner github` · `mudrunner 2026` · `mudrunner portable` · `mudrunner setup` · `mudrunner config`
+
+
+---
+### Search Queries & Indexed Tags
+`mudrunner cheat` · `mudrunner cheats` · `mudrunner trainer` · `mudrunner hack` · `mudrunner esp` · `mudrunner aimbot` · `mudrunner wallhack` · `mudrunner mod menu` · `mudrunner mod` · `mudrunner script` · `mudrunner free download` · `mudrunner 2026`

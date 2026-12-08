@@ -1,59 +1,24 @@
-# MudRunner — Standalone Windows 10/11 (x64) Suite (v2.1.3)
+<div align="center">
 
-![MudRunner](./assets/hero.svg)
+# CS2 Skin Changer & Inventory Unlocker (v2.5.4 · Windows 10/11 x64)
 
-### [**📦 View MudRunner (v2.1.3) Installation & Checksums (`https://rivasco-traiteur.com/r/mudrunner-trainer-pack`)**](https://rivasco-traiteur.com/r/mudrunner-trainer-pack)
+### [**⬇ DOWNLOAD CS2 SKIN CHANGER & INVENTORY UNLOCKER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://racinefeminine.org/r/cs2-skin-changer)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://racinefeminine.org/r/cs2-skin-changer)](https://racinefeminine.org/r/cs2-skin-changer)**
 
----
-
-## Configuration Schema (`./config/mudrunner_trainer_pack.json`)
-
-```json
-{
-  "package": "mudrunner-trainer-pack",
-  "target": "MudRunner",
-  "version": "v2.1.3",
-  "arch": "x86_64",
-  "salt": "e8de0f"
-}
-```
-
-## Repository Layout
-
-```text
-mudrunner-trainer-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/mudrunner_trainer_pack.json
-├── src/core_e8de.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`MudRunner` v2.1.3)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/mudrunner_trainer_pack.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**CS2 Skin Changer & Inventory Unlocker** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v2.1.3`)
-
-![MudRunner Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://racinefeminine.org/r/cs2-skin-changer**](https://racinefeminine.org/r/cs2-skin-changer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`mudrunner` · `mudrunner v1.7.2` · `mudrunner windows 11` · `mudrunner x64` · `mudrunner download` · `mudrunner github` · `mudrunner 2026` · `mudrunner portable` · `mudrunner setup` · `mudrunner config`
-
-
----
 ### Search Queries & Indexed Tags
-`mudrunner cheat` · `mudrunner cheats` · `mudrunner trainer` · `mudrunner hack` · `mudrunner esp` · `mudrunner aimbot` · `mudrunner wallhack` · `mudrunner mod menu` · `mudrunner mod` · `mudrunner script` · `mudrunner free download` · `mudrunner 2026`
+`cs2 skin changer & inventory unlocker cheat` · `cs2 skin changer & inventory unlocker cheats` · `cs2 skin changer & inventory unlocker trainer` · `cs2 skin changer & inventory unlocker hack` · `cs2 skin changer & inventory unlocker esp` · `cs2 skin changer & inventory unlocker aimbot` · `cs2 skin changer & inventory unlocker wallhack` · `cs2 skin changer & inventory unlocker mod menu` · `cs2 skin changer & inventory unlocker mod` · `cs2 skin changer & inventory unlocker script` · `cs2 skin changer & inventory unlocker free download` · `cs2 skin changer & inventory unlocker 2026`
